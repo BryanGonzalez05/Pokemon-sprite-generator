@@ -1,0 +1,97 @@
+body{
+    margin: 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 500px;
+    width: 500px;
+    border: 5px black solid;
+}
+
+#inputContainer{
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.warning{
+    position: absolute;
+    bottom: 50%;
+    text-align: center;
+    color:red
+}
+
+#inputContainer input{
+    border: 2px solid black;
+    height: 25px;
+    text-align: center;
+}
+
+#inputContainer button{
+    border: none;
+    border-radius: 10px;
+    padding: 7px 12px;
+    margin-left: 7px;
+    cursor: pointer;
+    color: white;
+    background-color: red;
+}
+
+#inputContainer button:hover{
+    background-color: rgb(255, 74, 74);
+}
+
+#inputContainer button:active{
+    background-color: rgb(255, 206, 206);
+}
+
+#imgBox{
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    margin-top: 25px;
+    z-index: 1;
+}
+
+.hidden{
+    display: none;
+}
+
+.suggestion{
+    position: absolute;
+    width: 162px;
+    max-height: 300px;
+    overflow: auto;
+    display: flex;
+    top: 90%;
+    left: 0%;
+    padding: 1px 2px 1px 2px;
+    margin: 0;
+    border: 1.6px solid black;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(203, 203, 203);
+}
+
+.suggestion li{
+    list-style:none;
+    width: 100%;
+    cursor: pointer;
+}
+
+.suggestion li:hover{
+    background-color:rgb(227, 227, 227);
+}
+
+.suggestion li:active{
+    background-color: white;
+    color:rgb(203, 203, 203)
+}
